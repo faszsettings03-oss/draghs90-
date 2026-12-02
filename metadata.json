@@ -1,0 +1,6 @@
+{
+  "name": "Limit Panel Dashboard",
+  "description": "Dashboard manajemen limit dan penjualan dengan tampilan gelap modern dan menu navigasi indigo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
